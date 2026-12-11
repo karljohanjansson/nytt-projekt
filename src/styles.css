@@ -1147,6 +1147,16 @@ body[data-page="start"] .header {
 
 /* ---------- Process ---------- */
 
+.process.section--dark {
+  background: #000000;
+  color: #ffffff;
+}
+
+.process.section--dark .process__head h2,
+.process.section--dark .process__head p {
+  color: #ffffff;
+}
+
 .process__head {
   max-width: 760px;
   margin: 0 auto clamp(2.5rem, 5vw, 4rem);
