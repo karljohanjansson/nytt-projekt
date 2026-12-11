@@ -187,77 +187,35 @@ if (serviceCards.length) {
   serviceCards.forEach((card) => cardObserver.observe(card));
 }
 
-// Footer logo glides up and docks dead-center onto the sticky header logo when scrolling to the footer.
-const headerLogoImg = document.querySelector(".header .logo img");
+// Size the footer so scrolling all the way down aligns the footer logo right onto the header logo.
 const footerEl = document.querySelector(".footer");
-const footerLogoLink = footerEl?.querySelector(".logo--footer");
-const footerLogoImg = footerLogoLink?.querySelector("img");
-const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+const footerLogoImg = footerEl?.querySelector(".logo--footer img");
 
-if (headerLogoImg && footerEl && footerLogoLink && footerLogoImg) {
-  let logoTicking = false;
-
-  const updateFooterLogo = () => {
-    logoTicking = false;
-
-    if (reducedMotionQuery.matches) {
-      footerLogoImg.style.transform = "";
-      footerLogoImg.classList.remove("is-flying");
-      return;
-    }
-
+if (header && footerEl && footerLogoImg) {
+  const alignFooterLogoHeight = () => {
     const viewportH = window.innerHeight;
-    const maxScroll = Math.max(0, document.documentElement.scrollHeight - viewportH);
+    const headerCenterY = header.offsetHeight / 2;
     const footerRect = footerEl.getBoundingClientRect();
-    const footerTop = footerRect.top + window.scrollY;
-    const startScroll = Math.max(0, footerTop - viewportH);
-    const span = maxScroll - startScroll;
+    const logoRect = footerLogoImg.getBoundingClientRect();
 
-    if (maxScroll <= 10 || span <= 1) {
-      footerLogoImg.style.transform = "";
-      footerLogoImg.classList.remove("is-flying");
-      return;
+    if (logoRect.height <= 0) return;
+
+    const logoCenterFromFooterTop =
+      logoRect.top - footerRect.top + logoRect.height / 2;
+    const targetFooterH = Math.round(
+      viewportH - headerCenterY + logoCenterFromFooterTop,
+    );
+
+    if (targetFooterH > 0) {
+      footerEl.style.minHeight = `${targetFooterH}px`;
     }
-
-    const raw = (window.scrollY - startScroll) / span;
-    const t = Math.min(1, Math.max(0, raw));
-
-    if (t <= 0.0005) {
-      footerLogoImg.style.transform = "";
-      footerLogoImg.classList.remove("is-flying");
-      return;
-    }
-
-    const eased = t * t * (3 - 2 * t);
-    const fromRect = footerLogoLink.getBoundingClientRect();
-    const toRect = headerLogoImg.getBoundingClientRect();
-
-    if (fromRect.width <= 0 || toRect.width <= 0) return;
-
-    const fromCx = fromRect.left + fromRect.width / 2;
-    const fromCy = fromRect.top + fromRect.height / 2;
-    const toCx = toRect.left + toRect.width / 2;
-    const toCy = toRect.top + toRect.height / 2;
-
-    const dx = (toCx - fromCx) * eased;
-    const dy = (toCy - fromCy) * eased;
-    const targetScale = toRect.width / fromRect.width;
-    const scale = 1 + (targetScale - 1) * eased;
-
-    footerLogoImg.classList.add("is-flying");
-    footerLogoImg.style.transform = `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) scale(${scale.toFixed(4)})`;
   };
 
-  const requestLogoUpdate = () => {
-    if (logoTicking) return;
-    logoTicking = true;
-    requestAnimationFrame(updateFooterLogo);
-  };
-
-  updateFooterLogo();
-  window.addEventListener("scroll", requestLogoUpdate, { passive: true });
-  window.addEventListener("resize", requestLogoUpdate, { passive: true });
-  window.addEventListener("load", requestLogoUpdate);
-  reducedMotionQuery.addEventListener?.("change", requestLogoUpdate);
+  alignFooterLogoHeight();
+  if (!footerLogoImg.complete) {
+    footerLogoImg.addEventListener("load", alignFooterLogoHeight, { once: true });
+  }
+  window.addEventListener("load", alignFooterLogoHeight);
+  window.addEventListener("resize", alignFooterLogoHeight, { passive: true });
 }
 
