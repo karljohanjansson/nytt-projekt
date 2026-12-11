@@ -1228,8 +1228,8 @@ body[data-page="start"] .header {
 
 .training.section--dark .training__copy p,
 .training.section--dark .training__list-title,
-.training.section--dark .course-list a,
-.training.section--dark .course-list a::after {
+.training.section--dark .course-list summary,
+.training.section--dark .course-list summary::after {
   color: #ffffff;
 }
 
@@ -1290,18 +1290,25 @@ body[data-page="start"] .header {
   border-top: 1px solid var(--line-soft);
 }
 
-.course-list a {
+.course-list summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
   padding: 0.95rem 0;
   font-size: 0.9375rem;
+  font-weight: 500;
   color: var(--ink);
+  cursor: pointer;
+  list-style: none;
   transition: color 0.2s ease;
 }
 
-.course-list a::after {
+.course-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.course-list summary::after {
   content: "";
   width: 30px;
   height: 26px;
@@ -1312,18 +1319,46 @@ body[data-page="start"] .header {
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 86.4'%3E%3Cpath d='M0 30.6H52L20.5 0H52.9L100 43.2L52.9 86.4H20.5L52 55.8H0Z'/%3E%3C/svg%3E")
     center / contain no-repeat;
   color: var(--muted-2);
-  transition: transform 0.2s ease, color 0.2s ease;
+  transition: transform 0.25s ease, color 0.2s ease;
 }
 
-
-
-.course-list a:hover {
-  color: var(--accent);
+.course-list summary:hover {
+  opacity: 0.9;
 }
 
-.course-list a:hover::after {
-  color: var(--accent);
+.course-list details:not([open]) summary:hover::after {
   transform: translateX(3px);
+}
+
+.course-list details[open] summary::after {
+  transform: rotate(90deg);
+}
+
+.course-list__body {
+  padding: 0 0 1.15rem;
+}
+
+.course-list__body p {
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 52ch;
+}
+
+.course-list__more {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.65rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #f6c453;
+  transition: color 0.2s ease;
+}
+
+.course-list__more:hover {
+  color: #ffd97a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ---------- FAQ ---------- */
