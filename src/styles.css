@@ -1561,7 +1561,7 @@ details[open] .faq__icon::after {
 
 .page-hero {
   background: var(--bg);
-  padding-block: clamp(2rem, 4vw, 3rem) clamp(3rem, 6vw, 5rem);
+  padding-block: 0 clamp(3rem, 6vw, 5rem);
 }
 
 .page-hero__grid {
