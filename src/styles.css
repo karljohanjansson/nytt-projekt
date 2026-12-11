@@ -1009,21 +1009,21 @@ body[data-page="start"] .header {
 }
 
 .service-card.service-card--zoom-out .service-card__media img {
-  transform: scale(0.86);
+  transform: scale(0.76);
   -webkit-mask-image: radial-gradient(
     ellipse at 50% 50%,
-    #000000 58%,
-    rgba(0, 0, 0, 0) 94%
+    #000000 54%,
+    rgba(0, 0, 0, 0) 90%
   );
   mask-image: radial-gradient(
     ellipse at 50% 50%,
-    #000000 58%,
-    rgba(0, 0, 0, 0) 94%
+    #000000 54%,
+    rgba(0, 0, 0, 0) 90%
   );
 }
 
 .service-card.service-card--zoom-out:hover .service-card__media img {
-  transform: scale(0.9);
+  transform: scale(0.8);
 }
 
 .service-card:not(.service-card--plain) .service-card__media::before {
