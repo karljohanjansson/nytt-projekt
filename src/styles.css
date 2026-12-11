@@ -2000,7 +2000,6 @@ body[data-page="kontakt"] {
   color-scheme: dark;
 }
 
-body[data-page="kontakt"] .contact-panel,
 body[data-page="kontakt"] .form-card {
   border: 1px solid var(--line-soft);
 }
@@ -2033,10 +2032,7 @@ body[data-page="kontakt"] .btn--ghost:hover {
 }
 
 .contact-panel {
-  margin-top: 2.5rem;
-  background: var(--bg-2);
-  border-radius: var(--radius-lg);
-  padding: clamp(1.5rem, 4vw, 2.5rem);
+  margin-top: 2rem;
 }
 
 .contact-list {
