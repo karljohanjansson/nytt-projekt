@@ -187,25 +187,3 @@ if (serviceCards.length) {
   serviceCards.forEach((card) => cardObserver.observe(card));
 }
 
-// Scroll progress hairline (Linear-style, top of viewport).
-const progressBar = document.querySelector("[data-scroll-progress]");
-if (progressBar) {
-  let progressTicking = false;
-  const updateProgress = () => {
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    const ratio = max > 0 ? window.scrollY / max : 0;
-    progressBar.style.width = `${(ratio * 100).toFixed(2)}%`;
-    progressTicking = false;
-  };
-  window.addEventListener(
-    "scroll",
-    () => {
-      if (progressTicking) return;
-      progressTicking = true;
-      requestAnimationFrame(updateProgress);
-    },
-    { passive: true },
-  );
-  updateProgress();
-}
-
