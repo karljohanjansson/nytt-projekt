@@ -1656,6 +1656,15 @@ details[open] .faq__icon::after {
   box-shadow: var(--shadow-card);
 }
 
+.page-hero__media--sign img {
+  aspect-ratio: auto;
+  width: auto;
+  max-width: 100%;
+  max-height: 580px;
+  object-fit: contain;
+  margin-inline: auto;
+}
+
 .page-hero__banner {
   margin: clamp(2.5rem, 5vw, 4rem) 0 0;
 }
@@ -2931,6 +2940,7 @@ details[open] .faq__icon::after {
   .testimonial__grid { grid-template-columns: 1fr; }
   .page-hero__grid { grid-template-columns: 1fr; }
   .page-hero__media img { aspect-ratio: 16 / 10; }
+  .page-hero__media--sign img { aspect-ratio: auto; max-height: 480px; }
   .service-detail__grid { grid-template-columns: 1fr; }
   .service-detail--reverse .service-detail__grid > .service-detail__copy { order: 0; }
   .service-detail--reverse .service-detail__grid > .service-detail__media { order: 0; }
