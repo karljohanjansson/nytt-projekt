@@ -416,9 +416,21 @@ ol {
   );
 }
 
+.logo--footer {
+  display: inline-block;
+}
+
 .logo--footer img {
   width: 132px;
   filter: brightness(0) invert(1);
+  transform-origin: center center;
+}
+
+.logo--footer img.is-flying {
+  position: relative;
+  z-index: 210;
+  pointer-events: none;
+  will-change: transform;
 }
 
 /* ---------- Nav ---------- */
@@ -2862,7 +2874,8 @@ details[open] .faq__icon::after {
     top: 5px;
   }
 
-  body.nav-open .header .logo {
+  body.nav-open .header .logo,
+  body.nav-open .logo--footer img.is-flying {
     opacity: 0;
     pointer-events: none;
   }
