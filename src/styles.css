@@ -1303,13 +1303,13 @@ body[data-page="start"] .header {
 
 .course-list a::after {
   content: "";
-  width: 34px;
+  width: 30px;
   height: 26px;
   flex-shrink: 0;
   background: currentColor;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 35 27'%3E%3Cpath d='M0 9.7h7.57V0L35 13.4L7.57 27V17.3H0Z'/%3E%3C/svg%3E")
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 86.4'%3E%3Cpath d='M0 30.6H52L20.5 0H52.9L100 43.2L52.9 86.4H20.5L52 55.8H0Z'/%3E%3C/svg%3E")
     center / contain no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 35 27'%3E%3Cpath d='M0 9.7h7.57V0L35 13.4L7.57 27V17.3H0Z'/%3E%3C/svg%3E")
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 86.4'%3E%3Cpath d='M0 30.6H52L20.5 0H52.9L100 43.2L52.9 86.4H20.5L52 55.8H0Z'/%3E%3C/svg%3E")
     center / contain no-repeat;
   color: var(--muted-2);
   transition: transform 0.2s ease, color 0.2s ease;
