@@ -851,7 +851,7 @@ body[data-page="start"] .header {
   background: linear-gradient(
     180deg,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.62) 100%
+    rgba(255, 255, 255, 0.78) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -864,7 +864,7 @@ body[data-page="start"] .header {
   background: linear-gradient(
     180deg,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.62) 100%
+    rgba(255, 255, 255, 0.78) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -931,7 +931,7 @@ body[data-page="start"] .header {
   background: linear-gradient(
     180deg,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.62) 100%
+    rgba(255, 255, 255, 0.78) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -944,7 +944,7 @@ body[data-page="start"] .header {
   background: linear-gradient(
     180deg,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.62) 100%
+    rgba(255, 255, 255, 0.78) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -1099,7 +1099,7 @@ body[data-page="start"] .header {
   background: linear-gradient(
     180deg,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.62) 100%
+    rgba(255, 255, 255, 0.78) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -1118,8 +1118,8 @@ body[data-page="start"] .header {
   overflow: hidden;
   background: linear-gradient(
     180deg,
-    rgba(255, 255, 255, 0.95) 0%,
-    rgba(255, 255, 255, 0.55) 100%
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(255, 255, 255, 0.74) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -1250,7 +1250,7 @@ body[data-page="start"] .header {
   background: linear-gradient(
     180deg,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.8) 100%
+    rgba(255, 255, 255, 0.88) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -2409,7 +2409,7 @@ a.contact-row__value:hover {
   background: linear-gradient(
     180deg,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.8) 100%
+    rgba(255, 255, 255, 0.88) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
