@@ -1295,9 +1295,10 @@ body[data-page="start"] .header {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.95rem 0;
-  font-size: 0.9375rem;
+  padding: 1.15rem 0;
+  font-size: 1.0625rem;
   font-weight: 500;
+  letter-spacing: -0.01em;
   color: var(--ink);
   cursor: pointer;
   list-style: none;
@@ -1339,8 +1340,8 @@ body[data-page="start"] .header {
 }
 
 .course-list__body p {
-  font-size: 0.875rem;
-  line-height: 1.65;
+  font-size: 0.9375rem;
+  line-height: 1.7;
   color: rgba(255, 255, 255, 0.9);
   max-width: 52ch;
 }
