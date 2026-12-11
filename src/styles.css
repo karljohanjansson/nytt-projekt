@@ -1682,7 +1682,7 @@ details[open] .faq__icon::after {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-  padding-block: 0.5rem 0;
+  padding-block: clamp(2.5rem, 5vw, 4rem) 0;
 }
 
 .service-index a {
