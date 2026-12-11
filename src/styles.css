@@ -1100,8 +1100,10 @@ body[data-page="start"] .header {
 .service-card.service-card--medium .service-card__media::after {
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0) 22%,
-    rgba(0, 0, 0, 0.76) 100%
+    rgba(0, 0, 0, 0) 24%,
+    rgba(0, 0, 0, 0.42) 56%,
+    rgba(0, 0, 0, 0.86) 84%,
+    rgba(0, 0, 0, 0.98) 100%
   );
 }
 
