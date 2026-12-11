@@ -1539,8 +1539,13 @@ details[open] .faq__icon::after {
   align-items: center;
   gap: 0.5rem;
   padding-top: 1.5rem;
+  padding-bottom: 0.5rem;
   font-size: 0.8125rem;
   color: var(--muted-2);
+}
+
+.page-hero .breadcrumbs {
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
 }
 
 .breadcrumbs a {
