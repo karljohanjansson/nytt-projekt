@@ -1076,6 +1076,35 @@ body[data-page="start"] .header {
   );
 }
 
+.service-card.service-card--medium .service-card__media::before {
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(255, 255, 255, 0.28) 0%,
+      rgba(255, 255, 255, 0) 42%
+    ),
+    radial-gradient(
+      ellipse at 50% 52%,
+      rgba(0, 0, 0, 0) 12%,
+      rgba(0, 0, 0, 0.72) 54%,
+      rgba(0, 0, 0, 1) 86%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.98) 0%,
+      rgba(0, 0, 0, 0.72) 4.2%,
+      rgba(0, 0, 0, 0) 18%
+    );
+}
+
+.service-card.service-card--medium .service-card__media::after {
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 22%,
+    rgba(0, 0, 0, 0.76) 100%
+  );
+}
+
 .service-card__overlay {
   position: absolute;
   inset: 0;
