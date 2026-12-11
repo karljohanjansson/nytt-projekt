@@ -2073,7 +2073,7 @@ a.contact-row__value:hover {
 }
 
 .contact-team {
-  margin-top: clamp(3rem, 6vw, 4.5rem);
+  margin-top: clamp(4.5rem, 8.5vw, 6.5rem);
 }
 
 .contact-team .section-head {
