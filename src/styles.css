@@ -2312,9 +2312,15 @@ a.contact-row__value:hover {
 }
 
 .glossary {
-  margin-top: 1.25rem;
+  margin-top: 1.5rem;
   display: grid;
-  gap: 1rem;
+  gap: 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.glossary > div {
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--line-soft);
 }
 
 .glossary dt {
