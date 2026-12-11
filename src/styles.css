@@ -336,6 +336,15 @@ ol {
   justify-content: flex-end;
 }
 
+.topbar__label {
+  margin-right: auto;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8e8e93;
+}
+
 .topbar__right {
   display: flex;
   align-items: center;
@@ -363,7 +372,7 @@ ol {
 }
 
 .topbar__phone {
-  margin-right: 2rem;
+  margin-right: 0;
 }
 
 .topbar__extra,
@@ -2804,8 +2813,8 @@ details[open] .faq__icon::after {
   }
 
   .topbar__phone { margin-right: 0; }
-  .topbar__right { gap: 1.25rem; }
-  .topbar__email { display: none; }
+  .topbar__right { gap: 1rem; }
+  .topbar__label { display: none; }
 
   .logo img { width: 100px; }
 
