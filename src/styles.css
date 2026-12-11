@@ -1008,6 +1008,24 @@ body[data-page="start"] .header {
   transform: scale(1.04);
 }
 
+.service-card.service-card--zoom-out .service-card__media img {
+  transform: scale(0.86);
+  -webkit-mask-image: radial-gradient(
+    ellipse at 50% 50%,
+    #000000 58%,
+    rgba(0, 0, 0, 0) 94%
+  );
+  mask-image: radial-gradient(
+    ellipse at 50% 50%,
+    #000000 58%,
+    rgba(0, 0, 0, 0) 94%
+  );
+}
+
+.service-card.service-card--zoom-out:hover .service-card__media img {
+  transform: scale(0.9);
+}
+
 .service-card:not(.service-card--plain) .service-card__media::before {
   content: "";
   position: absolute;
