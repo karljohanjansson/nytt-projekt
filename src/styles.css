@@ -2859,7 +2859,6 @@ details[open] .faq__icon::after {
   .hero__bg img { aspect-ratio: 4 / 3; }
 
   .proof__logos { gap: 1.75rem; }
-  .proof__logos img { height: 56px; }
 
   .bento__grid { grid-template-columns: 1fr; }
   .bento__tile--media { grid-column: span 1; }
