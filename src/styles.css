@@ -5,26 +5,26 @@
    ============================================================ */
 
 :root {
-  /* Light theme (default) */
-  --bg: #fbfbfd;
-  --bg-2: #f5f5f7;
-  --card: #ffffff;
-  --ink: #1d1d1f;
-  --ink-soft: #424245;
-  --muted: #6e6e73;
-  --muted-2: #6e6e73;
-  --line: #d2d2d7;
-  --line-soft: #e8e8ed;
+  /* Dark theme (default) */
+  --bg: #000000;
+  --bg-2: #1d1d1f;
+  --card: #1d1d1f;
+  --ink: #ffffff;
+  --ink-soft: #f5f5f7;
+  --muted: #b0b0b5;
+  --muted-2: #8e8e93;
+  --line: rgba(255, 255, 255, 0.18);
+  --line-soft: rgba(255, 255, 255, 0.1);
 
-  --accent: #c93626;
-  --accent-strong: #a92a1d;
-  --accent-soft: rgba(201, 54, 38, 0.08);
-  --accent-ring: rgba(201, 54, 38, 0.22);
+  --accent: #ff4d3d;
+  --accent-strong: #ff6a5c;
+  --accent-soft: rgba(255, 77, 61, 0.16);
+  --accent-ring: rgba(255, 77, 61, 0.3);
 
-  --green: #248a3d;
-  --green-soft: rgba(36, 138, 61, 0.1);
-  --yellow: #b25000;
-  --yellow-soft: rgba(178, 80, 0, 0.1);
+  --green: #30d158;
+  --green-soft: rgba(48, 209, 88, 0.14);
+  --yellow: #ff9f0a;
+  --yellow-soft: rgba(255, 159, 10, 0.14);
 
   --white: #ffffff;
 
@@ -47,8 +47,8 @@
   --topbar-h: 38px;
   --header-h: 64px;
 
-  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 28px rgba(0, 0, 0, 0.07);
-  --shadow-float: 0 12px 40px rgba(0, 0, 0, 0.12);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 36px rgba(0, 0, 0, 0.5);
+  --shadow-float: 0 12px 40px rgba(0, 0, 0, 0.55);
 }
 
 /* Dark section theme */
@@ -74,7 +74,7 @@
 }
 
 .section.section--gray {
-  background: var(--bg-2);
+  background: #0e0e10;
 }
 
 /* ---------- Reset ---------- */
@@ -93,6 +93,7 @@ html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 24px);
+  color-scheme: dark;
 }
 
 body {
@@ -1648,6 +1649,7 @@ details[open] .faq__icon::after {
 
 .service-detail {
   padding-block: clamp(3rem, 6vw, 5.5rem);
+  border-top: 1px solid var(--line-soft);
   scroll-margin-top: calc(var(--header-h) + 24px);
 }
 
@@ -1889,6 +1891,10 @@ details[open] .faq__icon::after {
   width: auto;
   object-fit: contain;
   margin-bottom: 1.5rem;
+}
+
+.cert-card img[src*="creditsafe"] {
+  filter: brightness(1.35);
 }
 
 .cert-card h3 {
@@ -2435,7 +2441,7 @@ a.contact-row__value:hover {
 }
 
 .policy__card a:hover {
-  background: var(--card);
+  background: rgba(255, 255, 255, 0.08);
   color: var(--ink);
 }
 
