@@ -271,7 +271,7 @@ ol {
   flex-shrink: 0;
 }
 
-.pill--red .pill__dot { background: var(--accent); }
+.pill--red .pill__dot { background: linear-gradient(180deg, #ff5d4e 0%, rgba(255, 77, 61, 0.55) 100%); }
 .pill--green .pill__dot { background: var(--green); }
 .pill--yellow .pill__dot { background: var(--yellow); }
 
@@ -1796,7 +1796,7 @@ details[open] .faq__icon::after {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--accent);
+  background: linear-gradient(180deg, #ff5d4e 0%, rgba(255, 77, 61, 0.55) 100%);
 }
 
 .service-detail__media img {
@@ -2392,7 +2392,7 @@ a.contact-row__value:hover {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--accent);
+  background: linear-gradient(180deg, #ff5d4e 0%, rgba(255, 77, 61, 0.55) 100%);
 }
 
 .topic-grid {
