@@ -174,6 +174,10 @@ nav?.querySelectorAll("a").forEach((link) => {
 });
 
 if (window.location.hash) {
+  requestAnimationFrame(() => {
+    scrollToHashTarget(window.location.hash, "instant");
+    revealVisible();
+  });
   window.addEventListener("load", () => {
     scrollToHashTarget(window.location.hash, "instant");
     revealVisible();

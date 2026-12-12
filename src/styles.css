@@ -3054,10 +3054,10 @@ details[open] .faq__icon::after {
   .page-hero__media img { aspect-ratio: 16 / 10; }
   .page-hero__media--sign img { aspect-ratio: auto; max-height: 480px; }
   .service-detail__grid { grid-template-columns: 1fr; }
-  .service-detail__grid > .service-detail__copy,
-  .service-detail--reverse .service-detail__grid > .service-detail__copy { order: 1; }
   .service-detail__grid > .service-detail__media,
-  .service-detail--reverse .service-detail__grid > .service-detail__media { order: 2; }
+  .service-detail--reverse .service-detail__grid > .service-detail__media { order: 1; }
+  .service-detail__grid > .service-detail__copy,
+  .service-detail--reverse .service-detail__grid > .service-detail__copy { order: 2; }
   .service-detail__media img { aspect-ratio: 16 / 10; }
   .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .course-detail { grid-template-columns: 1fr; }
