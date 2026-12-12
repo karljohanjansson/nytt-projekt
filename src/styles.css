@@ -635,6 +635,16 @@ ol {
   background: #c93626;
   border-color: #c93626;
   color: #ffffff;
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    rgba(255, 255, 255, 0.72) 100%
+  );
+  mask-image: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    rgba(255, 255, 255, 0.72) 100%
+  );
 }
 
 .btn--primary:hover,
