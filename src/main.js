@@ -89,15 +89,66 @@ document.addEventListener("click", (event) => {
   setSubmenu(false);
 });
 
+function getLayoutTop(el) {
+  let top = 0;
+  let cur = el;
+  while (cur) {
+    top += cur.offsetTop;
+    cur = cur.offsetParent;
+  }
+  return top;
+}
+
 function scrollToHashTarget(hash, behavior = "smooth") {
   if (!hash || hash === "#") return false;
   const id = decodeURIComponent(hash.slice(1));
   const target = document.getElementById(id);
   if (!target) return false;
   target.classList.add("is-visible");
+
+  if (target.classList.contains("service-detail")) {
+    const headerH = header?.offsetHeight || 64;
+    const viewportH = window.innerHeight;
+    const availH = viewportH - headerH;
+    const copyEl = target.querySelector(".service-detail__copy") || target;
+    const gridEl = target.querySelector(".service-detail__grid") || target;
+    const isStacked = window.innerWidth <= 900;
+    const copyTop = getLayoutTop(copyEl);
+    const copyHeight = copyEl.offsetHeight;
+
+    let targetTop;
+    if (isStacked) {
+      const padTop = Math.max(12, Math.min(24, Math.floor((availH - copyHeight) / 3)));
+      targetTop = copyTop - headerH - padTop;
+    } else {
+      const gridTop = getLayoutTop(gridEl);
+      const gridHeight = gridEl.offsetHeight;
+      if (gridHeight + 48 <= availH) {
+        targetTop = gridTop - headerH - Math.round((availH - gridHeight) / 2);
+      } else {
+        targetTop = copyTop - headerH - Math.max(16, Math.round((availH - copyHeight) / 2));
+      }
+    }
+
+    window.scrollTo({ top: Math.max(0, Math.round(targetTop)), behavior });
+    return true;
+  }
+
   target.scrollIntoView({ behavior, block: "start" });
   return true;
 }
+
+document.querySelectorAll(".service-index a[href^='#']").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    const hash = link.getAttribute("href") || "";
+    if (scrollToHashTarget(hash, "smooth")) {
+      event.preventDefault();
+      if (window.location.hash !== hash) {
+        history.pushState(null, "", hash);
+      }
+    }
+  });
+});
 
 nav?.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", (event) => {
