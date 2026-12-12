@@ -1177,13 +1177,13 @@ body[data-page="start"] .header {
 
 .service-card__overlay .text-link {
   margin-top: 0.85rem;
-  color: #f6c453;
+  color: var(--accent);
   font-size: 0.875rem;
   font-weight: 600;
 }
 
 .service-card__overlay .text-link:hover {
-  color: #ffd97a;
+  color: var(--accent-strong);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -1868,13 +1868,13 @@ details[open] .faq__icon::after {
 
 .course-card__content .text-link {
   margin-top: 0.75rem;
-  color: #f6c453;
+  color: var(--accent);
   font-size: 0.8125rem;
   font-weight: 600;
 }
 
 .course-card__content .text-link:hover {
-  color: #ffd97a;
+  color: var(--accent-strong);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -2861,17 +2861,6 @@ details[open] .faq__icon::after {
     180deg,
     #ff6354 0%,
     rgba(255, 77, 61, 0.74) 100%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.service-card__overlay .text-link {
-  background-image: linear-gradient(
-    180deg,
-    #f6c453 0%,
-    rgba(246, 196, 83, 0.74) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
