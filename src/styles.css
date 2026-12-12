@@ -2920,7 +2920,7 @@ details[open] .faq__icon::after {
 }
 
 /* Buttons, service jump pills & topic cards: fade inner <span> cleanly over normal background */
-.btn > span,
+.btn:not(.btn--primary):not(.btn--red) > span,
 .service-index a > span,
 .topic-card > span {
   display: inline-block;
