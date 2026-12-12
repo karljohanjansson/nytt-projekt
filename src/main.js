@@ -34,7 +34,9 @@ function setSubmenu(open) {
 
 function setNav(open) {
   if (!nav || !navToggle) return;
+  const wasOpen = nav.classList.contains("is-open");
   if (!open) setSubmenu(false);
+  if (open === wasOpen) return;
 
   // Lock body scroll without breaking sticky header (position:fixed technique).
   if (open) {
@@ -87,11 +89,49 @@ document.addEventListener("click", (event) => {
   setSubmenu(false);
 });
 
+function scrollToHashTarget(hash, behavior = "smooth") {
+  if (!hash || hash === "#") return false;
+  const id = decodeURIComponent(hash.slice(1));
+  const target = document.getElementById(id);
+  if (!target) return false;
+  target.classList.add("is-visible");
+  target.scrollIntoView({ behavior, block: "start" });
+  return true;
+}
+
 nav?.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
+  link.addEventListener("click", (event) => {
+    const href = link.getAttribute("href") || "";
+    const hashIdx = href.indexOf("#");
+    const samePageHash =
+      hashIdx !== -1 &&
+      (hashIdx === 0 || normalizePage(href.slice(0, hashIdx)) === currentPage);
+
     setNav(false);
     setSubmenu(false);
+
+    if (samePageHash) {
+      const hash = href.slice(hashIdx);
+      if (scrollToHashTarget(hash, "smooth")) {
+        event.preventDefault();
+        if (window.location.hash !== hash) {
+          history.pushState(null, "", hash);
+        }
+      }
+    }
   });
+});
+
+if (window.location.hash) {
+  window.addEventListener("load", () => {
+    scrollToHashTarget(window.location.hash, "instant");
+    revealVisible();
+  });
+}
+
+window.addEventListener("hashchange", () => {
+  const id = decodeURIComponent(window.location.hash.slice(1));
+  if (id) document.getElementById(id)?.classList.add("is-visible");
 });
 
 document.addEventListener("keydown", (event) => {
