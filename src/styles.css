@@ -1408,12 +1408,12 @@ body[data-page="start"] .header {
   margin-top: 0.65rem;
   font-size: 0.8125rem;
   font-weight: 600;
-  color: #f6c453;
+  color: #ffffff;
   transition: color 0.2s ease;
 }
 
 .course-list__more:hover {
-  color: #ffd97a;
+  color: rgba(255, 255, 255, 0.85);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
