@@ -1378,13 +1378,16 @@ body[data-page="start"] .header {
   width: 30px;
   height: 26px;
   flex-shrink: 0;
-  background: currentColor;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    rgba(255, 255, 255, 0.76) 100%
+  );
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 86.4'%3E%3Cpath d='M0 30.6H52L20.5 0H52.9L100 43.2L52.9 86.4H20.5L52 55.8H0Z'/%3E%3C/svg%3E")
     center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 86.4'%3E%3Cpath d='M0 30.6H52L20.5 0H52.9L100 43.2L52.9 86.4H20.5L52 55.8H0Z'/%3E%3C/svg%3E")
     center / contain no-repeat;
-  color: var(--muted-2);
-  transition: transform 0.25s ease, color 0.2s ease;
+  transition: transform 0.25s ease;
 }
 
 .course-list summary:hover {
@@ -1397,6 +1400,11 @@ body[data-page="start"] .header {
 
 .course-list details[open] summary::after {
   transform: rotate(90deg);
+  background: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    rgba(255, 255, 255, 0.76) 100%
+  );
 }
 
 .course-list__body {
