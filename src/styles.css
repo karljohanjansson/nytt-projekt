@@ -2811,7 +2811,8 @@ details[open] .faq__icon::after {
   .team-card__link a,
   .step__body::before,
   .stat__num,
-  .course-list__more
+  .course-list__more,
+  .cta-band__phone
 ) {
   background-image: linear-gradient(
     180deg,
@@ -2836,13 +2837,45 @@ details[open] .faq__icon::after {
 }
 
 .nav a[aria-current="page"],
-.nav a.is-current,
+.nav a.is-current {
+  background-image: linear-gradient(
+    180deg,
+    #ff6354 24%,
+    rgba(255, 77, 61, 0.74) 76%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 .nav a:hover,
 .nav__submenu a:hover {
   background-image: none;
   -webkit-background-clip: border-box;
   background-clip: border-box;
   -webkit-text-fill-color: currentColor;
+}
+
+.text-link {
+  background-image: linear-gradient(
+    180deg,
+    #ff6354 0%,
+    rgba(255, 77, 61, 0.74) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.service-card__overlay .text-link {
+  background-image: linear-gradient(
+    180deg,
+    #f6c453 0%,
+    rgba(246, 196, 83, 0.74) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 :is(
@@ -2854,15 +2887,19 @@ details[open] .faq__icon::after {
   .detail-list li,
   .info-list li,
   .policy__content li,
+  .policy__card a,
   .contact-row__label,
   .field > span,
+  .check > span,
   .breadcrumbs a,
   .breadcrumbs span,
   .topbar__label,
   .topbar__email,
   .topbar__phone,
   .footer__col a,
-  .footer__bottom a
+  .footer__social a,
+  .footer__bottom a,
+  .eyebrow
 ) {
   background-image: linear-gradient(
     180deg,
@@ -2873,6 +2910,71 @@ details[open] .faq__icon::after {
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
+.eyebrow--red {
+  background-image: linear-gradient(
+    180deg,
+    #ff6354 0%,
+    rgba(255, 77, 61, 0.74) 100%
+  );
+}
+
+/* Buttons, service jump pills & topic cards: fill via ::before so text keeps the vertical fade */
+.btn,
+.service-index a,
+.topic-card {
+  position: relative;
+  isolation: isolate;
+  background-color: transparent !important;
+  background-image: linear-gradient(
+    180deg,
+    #ffffff 22%,
+    rgba(255, 255, 255, 0.78) 78%
+  ) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn::before,
+.service-index a::before,
+.topic-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn::before { background-color: var(--bg-2); }
+.btn:hover::before { background-color: var(--line-soft); }
+
+.btn--primary::before,
+.btn--red::before { background-color: #c93626; }
+.btn--primary:hover::before,
+.btn--red:hover::before { background-color: #a92a1d; }
+
+.btn--ghost::before,
+.btn--outline::before { background-color: transparent; }
+.btn--ghost:hover::before,
+.btn--outline:hover::before { background-color: rgba(255, 255, 255, 0.1); }
+
+.btn--white {
+  background-image: linear-gradient(
+    180deg,
+    #1d1d1f 22%,
+    rgba(29, 29, 31, 0.72) 78%
+  ) !important;
+}
+.btn--white::before { background-color: #ffffff; }
+.btn--white:hover::before { background-color: #e8e8ed; }
+
+.service-index a::before { background-color: var(--bg-2); }
+.service-index a:hover::before { background-color: var(--line-soft); }
+
+.topic-card::before { background-color: var(--card); }
 
 .training :is(h2, h3, p, summary, .course-list__more),
 .faq :is(h2, h3, p, summary) {
@@ -2890,13 +2992,16 @@ details[open] .faq__icon::after {
 
 :is(
   .policy__content a,
+  .policy__card a,
   a.contact-row__value,
   .team-card__link a,
   .breadcrumbs a,
   .topbar__email,
   .topbar__phone,
   .footer__col a,
-  .footer__bottom a
+  .footer__social a,
+  .footer__bottom a,
+  .cta-band__phone
 ):hover {
   background-image: none;
   -webkit-background-clip: border-box;
