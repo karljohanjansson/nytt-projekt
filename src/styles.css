@@ -2116,6 +2116,11 @@ a.contact-row__value:hover {
   margin-inline: 0;
 }
 
+.contact-team .section-head h2 {
+  font-size: clamp(1.5rem, 2.8vw, 2.125rem);
+  letter-spacing: -0.03em;
+}
+
 .team-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
