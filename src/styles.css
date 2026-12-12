@@ -2181,31 +2181,31 @@ a.contact-row__value:hover {
 
 .contact-form__title {
   margin-top: clamp(3rem, 6vw, 4.5rem);
-  font-size: clamp(1.875rem, 3.6vw, 2.75rem);
-  letter-spacing: -0.035em;
+  font-size: clamp(1.5rem, 2.8vw, 2.125rem);
+  letter-spacing: -0.03em;
 }
 
 .form-card {
-  margin-top: 2rem;
+  margin-top: 1.5rem;
   background: var(--bg-2);
   border-radius: var(--radius-lg);
-  padding: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1.25rem, 3vw, 2rem);
 }
 
 .form {
   display: grid;
-  gap: 1.25rem;
+  gap: 0.9rem;
 }
 
 .form__row {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
+  gap: 0.9rem 1rem;
 }
 
 .field {
   display: grid;
-  gap: 0.45rem;
+  gap: 0.3rem;
 }
 
 .field span {
@@ -2218,7 +2218,7 @@ a.contact-row__value:hover {
 .field textarea,
 .field select {
   width: 100%;
-  padding: 0.8rem 1rem;
+  padding: 0.62rem 0.9rem;
   font-size: 0.9375rem;
   color: var(--ink);
   background: var(--card);
@@ -2230,7 +2230,7 @@ a.contact-row__value:hover {
 
 .field textarea {
   resize: vertical;
-  min-height: 120px;
+  min-height: 76px;
 }
 
 .field input::placeholder,
